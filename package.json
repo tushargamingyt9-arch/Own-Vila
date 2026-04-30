@@ -1,0 +1,14 @@
+{
+  "name": "instagram-clone",
+  "version": "1.0.0",
+  "description": "A full-featured Instagram clone with React Native (Expo) and Node.js backend",
+  "private": true,
+  "scripts": {
+    "backend": "cd backend && npm start",
+    "backend:dev": "cd backend && npm run dev",
+    "mobile": "cd mobile && npx expo start",
+    "install:all": "npm install && cd backend && npm install && cd ../mobile && npm install"
+  },
+  "keywords": ["instagram", "clone", "react-native", "expo", "nodejs", "mongodb"],
+  "license": "MIT"
+}
